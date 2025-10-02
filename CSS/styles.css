@@ -1,0 +1,272 @@
+/* ============ ESTILOS GERAIS ============ */
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	background: #f9f9f9;
+	margin: 0;
+	color: #333;
+    height: 100vh; 
+    min-height: 100vh;       
+    overflow-x: hidden;     
+    display: flex;        
+    flex-direction: column;
+}
+  
+  
+  /* ============ CABEÇALHO ============ */
+header {
+  position: relative; 
+  z-index: 1000;
+  background: #fdfdfd;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+}
+
+.placeholder {
+  width: 40px;
+  height: 40px;
+  background: #fff;
+}
+
+header img {
+  height: 45px;
+}
+
+.Logo{
+  margin-top:15px;
+  margin-bottom:15px;
+ }
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu ul li a {
+  color: #0b5ed7;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+.menu ul li a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+/* ============ MENU MOBILE LATERAL ============ */
+.menu-toggle {
+  display: none; /* escondemos o checkbox */
+}
+
+.menu-icon {
+  display: none; /* escondido no desktop */
+  position: absolute;
+  right: 5px;   /* gruda no lado direito */
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Menu mobile lateral */
+.menu-mobile {
+  position: fixed;
+  top: 0;
+  left: 0;                /* mude para right:0 se quiser do lado direito */
+  width: 250px;
+  height: 100vh;
+  background: #fdfdfd;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.15);
+  transform: translateX(-100%); /* escondido fora da tela */
+  transition: transform 0.3s ease;
+  padding: 20px;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+}
+
+/* quando checar, aparece */
+.menu-toggle:checked ~ .menu-mobile {
+  transform: translateX(0);
+}
+
+/* botão fechar (X) */
+.close-btn {
+  align-self: flex-end;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.close-btn img {
+  width: 24px;
+  height: 24px;
+}
+
+.menu-mobile ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-mobile ul li a {
+  color: #0b5ed7;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 0;
+}
+
+.menu-mobile ul li a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+/* Mostrar hamburguer só no mobile */
+@media screen and (max-width: 431px) {
+  .menu { display: none; }
+  .menu-icon { display: block; }
+}
+
+@media screen and (min-width: 432px) {
+  .menu-mobile { display: none; }
+}
+
+
+  /* ============ CONTEÚDO PRINCIPAL ============ */
+  main {
+    flex: 1;               /* ocupa todo o espaço disponível */
+    text-align: center;
+    padding: 39.9px;
+}
+  
+.destaque {
+  box-sizing: border-box;
+  margin: 20px auto;          /* centraliza e dá espaço em cima/baixo */
+  max-width: px;          /* aumenta o limite da largura */
+  width: 90%;                 /* ocupa quase toda a tela */
+  height: auto;               /* mantém proporção */
+  display: block;             /* melhor que flex para imagem sozinha */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  overflow: hidden;           /* evita cortes estranhos */
+}
+
+
+.destaque img {
+  width: 100%;                    /* imagem se adapta à largura do bloco */
+  height: auto;                   /* mantém proporção */
+  display: block;
+}
+  
+  main p {
+	font-size: 18px;
+	margin-top: 15px;
+  }
+
+ /* ===== Estilos do Footer ===== */
+footer {
+    background-color: #1b357e;   /* azul Ford */
+    color: #fff;
+    padding: 20px 20px;
+  }
+  
+  .footer-container {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;           
+    flex-wrap: wrap;               
+    gap: 20px;                     
+    max-width: 110px 0px;             
+    margin: 0 auto;                
+  }
+  
+  .footer-redes {
+    display: flex;
+    align-items: center; /* Alinha o texto e os ícones um ao lado do outro */
+    gap: 15px;           /* Espaço entre o texto "Redes Sociais" e os ícones */
+  }
+  
+  .footer-redes p {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0; /* Remove a margem padrão do parágrafo */
+  }
+  
+  .footer-icons {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .footer-icons img {
+    width: 35px;
+    height: 35px;
+    transition: transform 0.3s; /* Adiciona uma transição suave para o efeito */
+  }
+  
+  .footer-icons img:hover {
+    transform: scale(1.1); /* Aumenta levemente o ícone ao passar o mouse */
+  }
+  
+  .footer-logo img {
+    max-width: 120px;
+    height: auto;
+  }
+  
+  .copyright {
+  margin-right: 5%;  
+  font-size: 15px;
+  text-align: center;
+  }
+/* ======================== MOBILE ======================== */
+@media (max-width: 768px) {
+  header {
+      flex-direction: column;
+      gap: 10px;
+  }
+
+  .menu ul {
+      flex-direction: column;
+      gap: 10px;
+  }
+
+  .destaque {
+      max-width: 100%;
+      margin: 100px auto;
+  }
+
+  .footer-redes p {
+    display: none; /* esconde "Redes Sociais" no mobile */
+  }
+
+  .footer-container {
+    flex-direction: column;    /* empilha os itens */
+    align-items: flex-start;   /* ícones continuam à esquerda */
+    gap: 15px;
+    padding: 10px 15px;
+    position: relative;
+  }
+
+  /* Logo no topo à direita */
+  .footer-logo {
+    position: absolute;                
+    align-self: flex-end;      
+    margin-bottom: 10px;
+  }
+
+  .footer-logo img {
+    max-width: 100px;
+    height: auto;
+  }
+
+  .copyright {
+    width: 100%;
+    text-align: center;        
+    font-size: 14px;
+    margin-top: 10px;
+  }
+}

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Lian Negrão">
+  <link rel="stylesheet" href="CSS/reset.css">
+  <link rel="stylesheet" href="CSS/lancamento.css">
+  <title>Lançamento</title>
+</head>
+
+<body>
+
+  <header>
+    <img class="Logo" src="img/logo-ford-256.png" alt="Logo da Ford">
+
+    <nav class="menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="lancamento.html">Lançamento</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+
+    <div class="placeholder"></div>
+
+    <!-- checkbox DO MENU -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+
+    <!-- Ícone hamburguer -->
+    <div class="menu-icon">
+      <label for="menu-toggle" aria-label="Abrir menu">
+        <img src="./img/list.svg" alt="Abrir menu">
+      </label>
+    </div>
+
+    <!-- Menu mobile lateral -->
+    <div class="menu-mobile">
+      <!-- Botão de fechar -->
+      <label for="menu-toggle" class="close-btn">
+        <img src="./img/x.svg" alt="Fechar">
+      </label>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="lancamento.html">Lançamento</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="destaque_lancamento">
+    <iframe src="https://www.youtube.com/embed/vQsryuNmsL0" title="Ford Ranger 2022 | Gerações" frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </main>
+
+  <br>
+
+  <main>  
+  <div class="galeria-cards">
+
+  <!-- Card 1 -->
+  <div class="card">
+    <div class="image-container">
+      <img src="img/XL Cabine.jpg" alt="Ford Ranger XL Cabine Simples" class="car-img">
+    </div>
+
+    <div class="bottom-bar">
+      <div class="checkbox-container">
+        <input type="checkbox" id="car1" class="checkbox">
+        <label for="car1"></label>
+      </div>
+
+      <div class="info">
+        <h3 class="car-nome">XL Cabine Simples 2.2 Diesel 4X4 MT 2022</h3>
+        <p class="car-preco">R$ 183.850</p>
+      </div>
+
+      <img class="info-icon" src="img/info.png" alt="Mais informações"
+        title="XL Cabine Simples 2.2 Diesel 4X4 MT 2022 – R$ 183.850">
+    </div>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="card">
+    <div class="image-container">
+      <img src="img/xls 2.2 diesel.jpg" alt="Ford Ranger XLS 2.2 Diesel" class="car-img">
+    </div>
+
+    <div class="bottom-bar">
+      <div class="checkbox-container">
+        <input type="checkbox" id="car2" class="checkbox">
+        <label for="car2"></label>
+      </div>
+
+      <div class="info">
+        <h3 class="car-nome">XLS 2.2 Diesel 4X4 AT 2022</h3>
+        <p class="car-preco">R$ 220.690</p>
+      </div>
+
+      <img class="info-icon" src="img/info.png" alt="Mais informações"
+        title="XLS 2.2 Diesel 4X4 AT 2022 – R$ 220.690">
+    </div>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="card">
+    <div class="image-container">
+      <img src="img/storm.jpg" alt="Ford Ranger Storm" class="car-img">
+    </div>
+
+    <div class="bottom-bar">
+      <div class="checkbox-container">
+        <input type="checkbox" id="car3" class="checkbox">
+        <label for="car3"></label>
+      </div>
+
+      <div class="info">
+        <h3 class="car-nome">Storm 3.2 Diesel 4X4 AT 2022</h3>
+        <p class="car-preco">R$ 222.790</p>
+      </div>
+
+      <img class="info-icon" src="img/info.png" alt="Mais informações"
+        title="Storm 3.2 Diesel 4X4 AT 2022 – R$ 222.790">
+    </div>
+  </div>
+
+</div>
+
+<div class="comparar">
+  <button class="btn-comparar">Comparar Carros</button>
+</div>
+
+</main>
+
+  <footer>
+    <div class="footer-container">
+
+      <div class="footer-redes">
+        <p class="redes-texto">Redes Sociais</p>
+        <div class="footer-icons">
+          <a href="https://www.facebook.com/fordbrasil"><img src="img/facebook-50.png" alt="Facebook"></a>
+          <a href="https://www.instagram.com/fordbrasil/"><img src="img/instagram-logo-50.png" alt="Instagram"></a>
+          <a href="https://www.youtube.com/fordbrasil"><img src="img/youtube-squared-50.png" alt="YouTube"></a>
+        </div>
+      </div>
+
+      <p class="copyright">© 2025 Ford Motor Company. Todos os direitos reservados.</p>
+
+      <div class="footer-logo">
+        <img src="img/ford-96.png" alt="Ford">
+      </div>
+
+    </div>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,398 @@
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	background: white;
+	margin: 0;
+	color: #333;
+    height: 100vh; 
+    min-height: 100vh;       
+    overflow-x: hidden;     
+    display: flex;        
+    flex-direction: column;
+}
+ 
+ /* ============ CABEÇALHO ============ */
+ header {
+  position: relative; 
+  z-index: 1000;
+  background: #fdfdfd;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+}
+
+.placeholder {
+  width: 40px;
+  height: 40px;
+  background: #fff;
+}
+
+header img {
+  height: 45px;
+}
+
+
+.Logo{
+margin-top:15px;
+margin-bottom:15px;
+}
+
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu ul li a {
+  color: #0b5ed7;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+.menu ul li a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+/* ============ MENU MOBILE LATERAL ============ */
+.menu-toggle {
+  display: none; /* escondemos o checkbox */
+}
+
+.menu-icon {
+  display: none; /* escondido no desktop */
+  position: absolute;
+  right: 5px;   /* gruda no lado direito */
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Menu mobile lateral */
+.menu-mobile {
+  position: fixed;
+  top: 0;
+  left: 0;                /* mude para right:0 se quiser do lado direito */
+  width: 250px;
+  height: 100vh;
+  background: #fdfdfd;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.15);
+  transform: translateX(-100%); /* escondido fora da tela */
+  transition: transform 0.3s ease;
+  padding: 20px;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+}
+
+/* quando checar, aparece */
+.menu-toggle:checked ~ .menu-mobile {
+  transform: translateX(0);
+}
+
+/* botão fechar (X) */
+.close-btn {
+  align-self: flex-end;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.close-btn img {
+  width: 24px;
+  height: 24px;
+}
+
+.menu-mobile ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-mobile ul li a {
+  color: #0b5ed7;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 0;
+}
+
+.menu-mobile ul li a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+/* Mostrar hamburguer só no mobile */
+@media screen and (max-width: 431px) {
+  .menu { display: none; }
+  .menu-icon { display: block; }
+}
+
+@media screen and (min-width: 432px) {
+  .menu-mobile { display: none; }
+}
+
+/* ===== Container principal ===== */
+main {
+    background: white;
+    flex: 1;               /* ocupa todo o espaço disponível */
+    text-align: center;
+    padding: 30px;
+}
+
+hr {
+    width: 99%;
+    color: whitesmoke;
+    border-style: solid;
+    border-width: 0.4vh;
+}
+.contato-container {
+    display: flex;  /* Flex para lado a lado */
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    max-width: 1119px;
+    margin: 0 auto;
+    padding: 55px 50px;
+    border-radius: 10px;
+    background: white;
+  }
+  
+  .contato-imagem {
+    flex: 1.2;
+    display: flex;
+    justify-content: center;   
+    align-items: center;       
+    background: #fff;          
+    padding: 20px;             
+    border-radius: 8px;        
+}
+
+.contato-imagem img {
+    max-width: 80%;            /* diminui um pouco a largura */
+    height: auto;              /* mantém a proporção */
+    object-fit: contain;       /* evita distorção */
+}
+
+  
+  /* Formulário */
+  .contato-formulario {
+    flex: 1;
+    min-width: 350px;
+  }
+  
+  .contato-formulario h1 {
+    margin-bottom: 20px;
+    color: #0065cb;
+    text-align: left;
+    margin-left: 1%;
+  }
+  
+  /* ===== Formulário ===== */
+  .form-contato {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+  }
+  
+  .linha-dupla {
+      display: flex;
+      flex-direction: column; /* Troca para coluna */
+      gap: 15px;
+  }
+  
+  .campo {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+  }
+  
+  .form-contato input,
+  .form-contato select,
+  .form-contato textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+      transition: border 0.3s;
+      width: 100%;          /* ocupa toda a largura disponível */
+      max-width: 100%;      /* nunca passa do limite do pai */
+      margin-bottom: 10px;  /* mais espaço entre os campos */
+      box-sizing: border-box;
+      
+  }
+  
+  
+  .form-contato label[for="contato"] {
+      margin-right: 15%; 
+  }
+  
+  .form-contato input:focus,
+  .form-contato select:focus,
+  .form-contato textarea:focus {
+      border-color: #003366;
+      outline: none;
+  }
+  
+  /* ===== Botão Enviar ===== */
+  .btn-enviar {
+      padding: 12px;
+      margin-left: 45%; /* Empurra o botão para a esquerda */
+      background-color: #003366;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      width: 50%;
+  }
+  
+  .btn-enviar:hover {
+      background-color: #0055aa;
+      transform: scale(1.03);
+  }
+  
+/* ===== Estilos do Footer ===== */
+footer {
+    background-color: #1b357e;   /* azul Ford */
+    color: #fff;
+    padding: 20px 20px;
+  }
+  
+  .footer-container {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;           
+    flex-wrap: wrap;               
+    gap: 20px;                     
+    max-width: 110px 0px;             
+    margin: 0 auto;                
+  }
+  
+  .footer-redes {
+    display: flex;
+    align-items: center; /* Alinha o texto e os ícones um ao lado do outro */
+    gap: 15px;           /* Espaço entre o texto "Redes Sociais" e os ícones */
+  }
+  
+  .footer-redes p {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0; /* Remove a margem padrão do parágrafo */
+  }
+  
+  .footer-icons {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .footer-icons img {
+    width: 35px;
+    height: 35px;
+    transition: transform 0.3s; /* Adiciona uma transição suave para o efeito */
+  }
+  
+  .footer-icons img:hover {
+    transform: scale(1.1); /* Aumenta levemente o ícone ao passar o mouse */
+  }
+  
+  .footer-logo img {
+    max-width: 120px;
+    height: auto;
+  }
+  
+  .copyright {
+  margin-right: 5%;  
+  font-size: 15px;
+  text-align: center;
+  }
+  
+/* ======================== MOBILE ======================== */
+@media (max-width: 768px) {
+  header {
+      flex-direction: column;
+      gap: 10px;
+  }
+
+  .menu ul {
+      flex-direction: column;
+      gap: 10px;
+  }
+
+  .destaque {
+      max-width: 100%;
+      margin: 100px auto;
+  }
+
+  .footer-redes p {
+    display: none; 
+  }
+
+  .footer-container {
+    flex-direction: column;    /* empilha os itens */
+    align-items: flex-start;   /* ícones continuam à esquerda */
+    gap: 15px;
+    padding: 10px 15px;
+    position: relative;
+  }
+
+  /* Logo no topo à direita */
+  .footer-logo {
+    position: absolute;                
+    align-self: flex-end;      
+    margin-bottom: 10px;
+  }
+
+  .footer-logo img {
+    max-width: 100px;
+    height: auto;
+  }
+
+  .copyright {
+    width: 100%;
+    text-align: center;        
+    font-size: 14px;
+    margin-top: 10px;
+  }
+
+  /* Contato */
+  .contato-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contato-imagem {
+    justify-content: center;
+  }
+
+  .contato-imagem img {
+    max-width: 100%;
+    height: auto;
+    margin-left: 0;
+  }
+
+  .contato-formulario {
+    width: 100%;
+    min-width: unset;
+  }
+
+  .form-contato input,
+  .form-contato select,
+  .form-contato textarea {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .btn-enviar {
+    margin-left: 0;
+    width: 100%;
+  }
+
+}
